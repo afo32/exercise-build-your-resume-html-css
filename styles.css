@@ -1,0 +1,86 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+
+.bigBoss {
+    max-width: 1200px;
+    margin: auto;
+}
+
+h2 {
+    font-size: 40px;
+}
+
+.title {
+    background-color: rgb(42, 119, 167);
+    padding: 50px 50px 20px 20px;
+    color: white;
+    height: 100px;
+    
+}
+
+.title h1, h3 {
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    display: flex;
+}
+
+.box {
+    display: flex;
+    flex-direction: column;
+}
+
+.box h2 {
+    color: rgb(42, 119, 167);
+    border-bottom: solid 5px rgb(42, 119, 167);
+}
+
+.box1 {
+flex-basis: 900px;
+margin: 0 20px 0 15px;
+}
+
+
+.jobs {
+width: 500px;
+}
+
+.box2 {
+    background-color: rgb(180, 180, 180);
+    padding: 0 15px 0 15px;}
+
+.info-box {
+    display: flex;
+    flex-direction: column;
+}
+
+.icon {
+    display: flex;
+    align-items: center;
+}
+
+.info-box p {
+    margin: 5px;
+}
+
+.skills {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+label {
+  padding-right: 10px;
+  font-size: 1rem;
+}
+
+progress {
+    width: 300px;
+    height: 20px;
+}
