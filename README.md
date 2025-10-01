@@ -45,3 +45,4 @@ Look at the expected result and use a marker to identify the tags, imagen what C
     - You can apply a style to all of your h1 at once to make them stronger.
     - You can apply the font family to the entire website `<body>`.
     - You can pick the colors for everything and then only specify different colors for the few exceptions.
+# cv
